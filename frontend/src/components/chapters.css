@@ -1,0 +1,74 @@
+.chapters-trigger { margin-right: auto; }
+.novel-dialog:has(.chapter-panel) { width: min(94vw, 1024px); }
+.chapter-panel { font-size: 14px; border-top: 1px solid var(--color-line); }
+.chapter-panel button:disabled { cursor: not-allowed; }
+.chapter-top, .chapter-count, .chapter-controls, .chapter-settings, .chapter-tools, .chapter-heading,
+.chapter-ref div { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: space-between; }
+.chapter-top { padding: 14px 0 20px; }
+.chapter-top span, .chapter-controls span, .chapter-count span, .chapter-list small, .chapter-ref,
+.split-position, .split-guide { color: var(--color-muted); font-size: 13px; }
+.chapter-layout { display: grid; gap: 26px; grid-template-columns: minmax(202px, 26%) minmax(0, 1fr); }
+.chapter-layout aside { min-width: 0; border-right: 1px solid #35363d; padding-right: 20px; }
+.chapter-count { min-height: 32px; margin-bottom: 12px; gap: 5px; }
+.chapter-count h3 { font-size: 16px; font-weight: 600; }
+.chapter-list { display: flex; flex-direction: column; max-height: 46svh; overflow: auto; gap: 5px; padding: 4px 3px; }
+.chapter-list button { display: flex; flex-shrink: 0; align-items: baseline; gap: 12px; padding: 12px;
+  text-align: left; border: 1px solid transparent; border-radius: 10px; }
+.chapter-list button:hover:enabled { background: #282930; }
+.chapter-list button[aria-pressed=true] { color: #ffc198; background: #392c27; border-color: #e1986580; }
+.chapter-list button span { color: #8e8f9d; font-size: 12px; font-variant-numeric: tabular-nums; }
+.chapter-list button[aria-pressed=true] span { color: var(--color-accent); }
+.chapter-list strong { font-weight: 550; overflow-wrap: anywhere; }
+.chapter-list small { display: block; margin-top: 5px; font-size: 12px; }
+.chapter-settings { border-top: 1px solid #ffffff12; padding: 14px 4px 0; margin-top: 14px; }
+.chapter-settings button { font-size: 13px; }
+.chapter-heading { min-height: 32px; gap: 9px; margin-bottom: 14px; }
+.chapter-heading h3 { font-size: 18px; font-weight: 600; overflow-wrap: anywhere; }
+.chapter-tools { gap: 6px; justify-content: flex-start; }
+.chapter-tools button { border-radius: 7px; background: #282930; color: #d9d8de; padding: 6px 10px; font-size: 13px; }
+.chapter-tools button:hover:enabled { color: var(--color-accent); background: #37363c; }
+.chapter-controls { justify-content: flex-start; gap: 4px; margin: 12px 0; }
+.chapter-controls select { appearance: auto; max-width: 100%; height: 34px; font-size: 13px;
+  padding: 4px 10px; border-radius: 8px; }
+.chapter-controls span { margin-left: auto; }
+.chapter-page .reading-text { min-height: 29svh; max-height: 40svh; }
+.chapter-page .split-text { font-family: inherit; font-size: 16px; line-height: 2; max-height: 28svh; caret-color: #ffa267; }
+.chapter-ref { font-variant-numeric: tabular-nums; margin-top: 14px; }
+.chapter-ref summary { cursor: pointer; width: fit-content; }
+.chapter-ref div { padding: 10px 0 0; justify-content: flex-start; }
+.chapter-ref code { color: #d8d9df; user-select: all; overflow-wrap: anywhere; }
+.chapter-ref button { font-size: 13px; }
+.chapter-success { color: #80ddba; margin-top: 10px; }
+.chapter-form { background: #16171c; border-radius: 12px; padding: 18px; margin-top: 12px;
+  line-height: 1.75; overflow-wrap: anywhere; }
+.chapter-form label { margin: 0 0 6px; }
+.chapter-form input { padding: 8px 12px; }
+.split-position { margin-top: 8px; }
+.split-guide { margin-bottom: 10px; }
+.chapter-legacy { padding: 22px 14px; text-align: center; }
+.chapter-legacy .primary { margin-top: 16px; }
+@media (width < 46rem) {
+  .chapter-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .chapter-top { padding: 10px 0; }
+  .chapter-layout aside { border-right: 0; padding-right: 0; }
+  .chapter-count { margin-bottom: 3px; }
+  .chapter-list { flex-direction: row; max-height: 22svh; padding-inline: 1px; }
+  .chapter-list button { width: 162px; gap: 7px; padding: 9px; background: #191a20; }
+  .chapter-list strong { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .chapter-settings { border-top: 0; padding: 6px 0 12px; margin: 0; border-bottom: 1px solid #ffffff12; }
+  .chapter-page .reading-text { min-height: 100px; max-height: 30svh; }
+  .chapter-heading { margin-bottom: 8px; }
+  .chapter-form { padding: 12px; }
+}
+@media (width < 32rem) {
+  .chapters-trigger { margin: 0; }
+  .novel-dialog:has(.chapter-panel) { padding: 16px; }
+  .chapter-tools button { font-size: 12px; padding: 6px 8px; }
+  .chapter-controls select { font-size: 12px; }
+  .chapter-heading h3 { font-size: 16px; }
+}
+.split-preview, .split-preview label { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.split-preview { margin-top: 10px; gap: 12px; }
+.split-preview label { font-size: 13px; margin: 0; }
+.split-preview input { width: 100px; padding: 5px 8px; }
+.split-preview span { color: #ffd0ac; font-size: 13px; overflow-wrap: anywhere; }

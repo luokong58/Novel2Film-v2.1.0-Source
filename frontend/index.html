@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101114" />
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <title>Novel2Film · 小说影视化创作平台</title>
+  </head>
+  <body>
+    <div id="root">
+      <main style="font:16px/1.7 system-ui;padding:36px;color:#f8f4ee;background:#181717">
+        <strong>Novel2Film</strong>
+        <p id="startup">正在打开创作工作台…</p>
+      </main>
+    </div>
+    <script>
+      window.setTimeout(() => {
+        const message = document.getElementById('startup')
+        if (message) {
+          message.textContent = '工作台未能载入。请关闭程序，完整解压安装包并检查 WebView2 后重试。'
+        }
+      }, 12000)
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

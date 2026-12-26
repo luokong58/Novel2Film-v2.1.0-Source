@@ -1,0 +1,28 @@
+.media-dialog { margin:auto; width:min(1120px,96vw); max-height:92dvh; overflow:auto; padding:clamp(14px,3vw,28px); border:1px solid #45474b; border-radius:18px; background:#17191e; color:#f7f2e9; overflow-wrap:anywhere; }
+.media-dialog::backdrop { background:#08090bdc; }
+.media-header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-bottom:12px; }
+.media-dialog h2 { font-size:1.5rem; font-weight:650; margin:0; }
+.media-dialog h3 { font-size:1.05rem; font-weight:650; margin:0 0 8px; }
+.media-dialog small { color:#b8bbc4; }
+.media-layout { display:grid; grid-template-columns:minmax(280px, 1fr) minmax(0,1.4fr); gap:18px; }
+.media-box { display:flex; flex-direction:column; gap:12px; background:#23252c; padding:18px; border-radius:12px; min-width:0; }
+.media-box label { display:grid; gap:6px; color:#eebd91; font-size:14px; }
+.media-box input,.media-box select,.media-box textarea { width:100%; min-width:0; background:#101115; color:#f5f1e9; padding:9px; border:1px solid #45474b; border-radius:8px; }
+.media-box textarea { min-height:130px; resize:vertical; }
+.media-box button:disabled,.media-dialog button:disabled { opacity:.5; cursor:not-allowed; }
+.media-list { display:grid; gap:6px; max-height:340px; overflow:auto; }
+.media-row { display:grid; text-align:left; grid-template-columns:minmax(0,1fr); gap:4px; color:inherit; background:#16181d; border-radius:8px; border:1px solid #45474b; padding:10px; }
+.media-selected { border-color:#e9a56d; background:#3e2e25; }
+.media-preview { width:100%; object-fit:contain; max-height:48vh; background:#101115; border-radius:8px; }
+.media-note { background:#332b22; color:#ffe2c0; border:1px solid #6e5135; padding:10px; border-radius:8px; }
+.media-dialog [role="alert"] { color:#ffb4ad; }
+.media-dialog p { margin:0; white-space:pre-wrap; }
+.media-dialog hr { border:0; border-top:1px solid #45474b; }
+@media(max-width:720px) {.media-layout{grid-template-columns:minmax(0,1fr)} .media-box{padding:12px}}
+
+.media-actions { display:flex; flex-wrap:wrap; gap:8px; }
+.studio .media-dialog section.media-box { display:flex; flex-direction:column; gap:12px; margin:0; }
+.studio .media-dialog textarea { height:auto; min-height:130px; font:inherit; }
+.studio .media-dialog .media-header { align-items:center; }
+
+.film-assembly{margin-top:16px}.film-assembly ol{display:grid;gap:8px;padding-left:24px}.film-assembly li{padding:8px;border-bottom:1px solid var(--border,#444)}.film-manifest{max-height:200px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}

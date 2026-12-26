@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77,<85"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "novel2film-backend"
+version = "2.1.0"
+description = "Local API for Novel2Film"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pypdf==7.4.1",
+    "defusedxml==0.7.1",
+    "fastapi==0.168.3",
+    "pydantic==2.14.4",
+    "python-dotenv==1.2.4",
+    "SQLAlchemy==2.0.59",
+    "uvicorn==0.58.0",
+]
+
+[project.optional-dependencies]
+desktop = [
+    "pywebview==6.2.1",
+    "pyinstaller==6.22.3",
+]
+desktop-test = [
+    "playwright==1.66.1",
+    "psutil==7.2.2",
+]
+test = [
+    "httpx2==2.18.1",
+    "pytest==9.2.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["app", "app.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
